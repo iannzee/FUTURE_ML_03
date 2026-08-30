@@ -1,0 +1,5 @@
+Candidate Name,Fit Score (%),Text Similarity Score,Matched Skills,Missing Required Skills,Total Skills Identified,Rank
+Alice Smith (ML Specialist),43.68,0.195,"aws, docker, fastapi, git, machine learning, nlp, pandas, problem solving, python, scikit-learn, spacy, sql","azure, communication, feature engineering",14,1
+Charlie Brown (Data Analyst),18.61,0.088,"communication, feature engineering, pandas, python, sql","aws, azure, docker, fastapi, git, machine learning, nlp, problem solving, scikit-learn, spacy",10,2
+Diana Prince (Junior ML Developer),17.98,0.077,"docker, git, machine learning, python, scikit-learn","aws, azure, communication, fastapi, feature engineering, nlp, pandas, problem solving, spacy, sql",7,3
+Bob Jones (Web Developer),13.24,0.087,"communication, git, python","aws, azure, docker, fastapi, feature engineering, machine learning, nlp, pandas, problem solving, scikit-learn, spacy, sql",4,4
